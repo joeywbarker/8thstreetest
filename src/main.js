@@ -25,6 +25,9 @@ window.addEventListener('load', () => {
       },
     },
     scene: [TestScene],
+    input: {
+      gamepad: true,
+    },
   };
 
   window.game = new Phaser.Game(config);

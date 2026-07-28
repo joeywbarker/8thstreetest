@@ -77,7 +77,7 @@ export class TestScene extends Phaser.Scene {
       `Player Y: ${Math.round(this.player.sprite.y)}`,
       `Camera X: ${Math.round(this.cameras.main.scrollX)}`,
       `Camera Y: ${Math.round(this.cameras.main.scrollY)}`,
-      `Gamepad Connected: ${this.input.gamepad.pad1 ? 'Yes' : 'No'}`,
+      `Gamepad Connected: ${this.input.gamepad?.pad1 ? 'Yes' : 'No'}`,
     ].join('\n'));
   }
 }

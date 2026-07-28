@@ -34,6 +34,10 @@ export class InputManager {
   }
 
   bindGamepad() {
+    if (!this.scene.input.gamepad) {
+      return;
+    }
+
     this.scene.input.gamepad.on('connected', (pad) => {
       this.gamepad = pad;
     });
@@ -77,6 +81,6 @@ export class InputManager {
   }
 
   isRunning() {
-    return this.touch.action || (this.gamepad && this.gamepad.A);
+    return this.touch.action || Boolean(this.gamepad && this.gamepad.A);
   }
 }
